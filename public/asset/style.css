@@ -1,0 +1,495 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #064935;
+    color: white;
+    padding: 15px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.auth {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.login {
+    font-size: 11px;
+    color: #fff;
+}
+
+.user-icon {
+    font-size: 14px;
+}
+
+/* HERO */
+.hero {
+    background: #064935;
+    padding: 40px 0;
+    color: white;
+    position: relative;
+}
+
+.hero-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.hero-text h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    line-height: 1.5;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.shop-btn {
+    display: inline-block;
+    padding: 8px 20px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+.hero-logo img {
+    width: 240px;
+    height: auto;
+}
+
+
+/* PRODUCTS TITLE */
+.product-title {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* PRODUCT SECTION */
+.products {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 0 20px;
+}
+
+.product-card {
+    background: #e5bf00;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    border-radius: 10px;
+    border: 3px solid #d4aa00;
+}
+
+.product-left h4 {
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.product-left button {
+    background: #000;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 11px;
+}
+
+.product-img {
+    width: 120px;
+    height: auto;
+}
+
+.single {
+    grid-column: span 2;
+}
+
+/* STAR DECOR */
+.star-decor {
+    position: relative;
+    width: 180px;
+    margin-top: 30px;
+}
+
+.star-decor .star-img {
+    width: 60%;
+    height: auto;
+    transform: rotate(-10deg);
+}
+
+/* BEST SELLER */
+.best-seller-section {
+    background: #0d4538;
+    padding: 40px 0 60px;
+    margin-top: 20px;
+}
+
+.best-seller-title {
+    background: #0d4538;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    width: 180px;
+    margin: 0 auto 30px;
+    padding: 8px 0;
+    border-radius: 5px;
+    border: 2px solid #063328;
+}
+
+.best-seller-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 0 20px;
+}
+
+.seller-card {
+    background: white;
+    padding: 12px;
+    border-radius: 5px;
+    border: 2px solid #e2e2e2;
+    text-align: center;
+}
+
+.seller-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.category {
+    font-size: 12px;
+    color: #777;
+    margin-top: 10px;
+}
+
+.product-name {
+    font-size: 15px;
+    margin-top: 3px;
+    color: #000;
+}
+
+.more-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-more {
+    background: #ffffff;
+    border: 2px solid #0d4538;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-more:hover {
+    background: #e5e5e5;
+}
+
+
+/* LOCATION */
+.location-section {
+    margin-top: 20px;
+    background: #f4c400;
+    padding: 40px 20px;
+}
+
+.location-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.location-info h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.address {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 40px;
+    background: #000;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.location-map {
+    width: 100%;
+    height: 380px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* ============================= */
+/*          RESPONSIVE           */
+/* ============================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+    .best-seller-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .products {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Tablet kecil / HP besar */
+@media (max-width: 768px) {
+
+    .hero-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .hero-logo img {
+        width: 180px;
+    }
+
+    .best-seller-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .location-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+
+/* HP */
+@media (max-width: 480px) {
+    .nav-links { display: none; }
+
+    .hero {
+        padding: 24px 0;
+    }
+
+    .hero-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 0 14px;
+    }
+
+    .hero-text h3 { font-size: 18px; }
+    .hero-text p { font-size: 13px; }
+    .shop-btn { padding: 8px 14px; font-size: 13px; }
+
+    .hero-logo { 
+        position: absolute; 
+        right: 12px; 
+        top: 10px; 
+        width: 72px; 
+    }
+
+    .hero-logo img { 
+        width: 72px; 
+        height: auto; 
+    }
+
+    /* Produk utama */
+    .products { 
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 12px; 
+        padding: 0 12px;
+    }
+
+    .product-card { 
+        grid-template-columns: 1fr; 
+        padding: 12px; 
+    }
+
+    .product-img { width: 80px; }
+
+    /* Best Seller 1 kolom */
+    .best-seller-grid {
+        grid-template-columns: 1fr;
+        padding: 0 12px;
+    }
+
+    .location-map { height: 200px; }
+
+    .login { font-size: 12px; }
+    .user-icon { font-size: 16px; }
+}
+
+/* ABOUT */
+
+/* ========== HERO ========== */
+.about-hero {
+    padding: 60px 10%;
+    background: #f3f7f4;
+    text-align: center;
+}
+
+.about-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-logo {
+    width: 220px;
+    margin-bottom: 20px;
+}
+
+.about-description {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* ========== SECTIONS ========== */
+.about-section {
+    padding: 40px 10%;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ========== PRODUCT CARDS (MATCH THE PHOTO) ========== */
+.product-card {
+    background: #004d45;          /* warna hijau tua sesuai foto */
+    color: #ffffff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 20px;          /* bentuk rounded sesuai foto */
+    width: 90%;
+    position: relative;           /* supaya tombol bisa menempel bawah kanan */
+}
+
+.product-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.product-card ul {
+    margin-left: 20px;
+    margin-bottom: 40px;          /* agar tombol tidak nabrak tulisan */
+    line-height: 1.6;
+}
+
+/* Tombol kecil pojok kanan bawah */
+.card-btn {
+    background: #ffffff;
+    color: #004d45;
+    border: none;
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+
+    position: absolute;
+    right: 20px;
+    bottom: 15px;
+}
+
+.card-btn:hover {
+    background: #e2e2e2;
+}
+
+/* ========== IMAGES ========== */
+.image-center {
+    text-align: center;
+}
+
+.structure-img {
+    width: 85%;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 700px) {
+    .product-card {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .product-title {
+        font-size: 16px;
+    }
+
+    .about-title {
+        font-size: 28px;
+    }
+
+    .card-btn {
+        right: 15px;
+        bottom: 10px;
+        padding: 4px 12px;
+    }
+}
+
